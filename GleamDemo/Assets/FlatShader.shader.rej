@@ -1,0 +1,17 @@
+***************
+*** 34,40 ****
+  			fixed4 c;
+  			
+  			#ifdef SPOT
+- 			fixed mult = 1.2;
+  			#else
+  			fixed mult = atten * 5;
+  			#endif
+--- 34,40 ----
+  			fixed4 c;
+  			
+  			#ifdef SPOT
++ 			fixed mult = 1;
+  			#else
+  			fixed mult = atten * 5;
+  			#endif
